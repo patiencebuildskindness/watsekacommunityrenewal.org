@@ -48,7 +48,10 @@ var PAVERS = [
   ['Gary and Deanna', 'Martin'],
   ['In Loving Memory of', 'Lee and Alice', 'Valentine'],
   ['IN LOVING MEMORY', 'R.P.DEVINE FAMILY', 'EST 1920'],
+  ['In memory of', 'Art Brown', 'a loving father'],
+  ['Tom and Marilyn', 'Tibbetts'],
   ['In memory of', 'Kenneth E. Tucker', '1937 - 2007'],
+  ['Debbe Quick', 'a kind and', 'caring friend'],
   ['ST. Edmund\'s', 'Council of', 'Catholic Women 2026']
 ];
 
