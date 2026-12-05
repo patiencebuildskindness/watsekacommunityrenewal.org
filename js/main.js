@@ -52,7 +52,9 @@ var PAVERS = [
   ['Tom and Marilyn', 'Tibbetts'],
   ['In memory of', 'Kenneth E. Tucker', '1937 - 2007'],
   ['Debbe Quick', 'a kind and', 'caring friend'],
-  ['ST. Edmund\'s', 'Council of', 'Catholic Women 2026']
+  ['Watseka', 'Masonic Lodge #446', 'Established 1865'],
+  ['ST. Edmund\'s', 'Council of', 'Catholic Women 2026'],
+  ['In Loving Memory of', 'Our Dad Cody Gregory', 'Rowan Parker Briggs']
 ];
 
 // Sample inscriptions that fill out the wall until enough real bricks are
