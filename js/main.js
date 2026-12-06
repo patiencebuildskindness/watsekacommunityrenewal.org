@@ -26,6 +26,7 @@ var PAVERS = [
   ['In memory of', 'Ruth Ann', 'Dannehl'],
   ['In Loving Memory of', 'David A Canady', 'Lisa and Steve'],
   ['In Memory of', 'Guy and Betty Yates', 'Dan and Lisa Yates'],
+  ['The Allhands Family'],
   ['In Loving Memory of', 'Gene & Joyce Eilers'],
   ['In Loving Memory of', 'Scott C. Elliott'],
   ['Michael Memenga', 'In Memory'],
