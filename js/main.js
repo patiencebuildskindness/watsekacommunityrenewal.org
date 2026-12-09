@@ -56,9 +56,12 @@ var PAVERS = [
   ['Watseka', 'Masonic Lodge #446', 'Established 1865'],
   ['ST. Edmund\'s', 'Council of', 'Catholic Women 2026'],
   ['In Loving Memory of', 'Our Dad Cody Gregory', 'Rowan Parker Briggs'],
+  ['Watseka FFA', '2027'],
   ['Jake Shawna', 'Aden Abby Quick'],
   ['C & C Tire and', 'Auto Service'],
-  ['Dennis and Linda', 'Clatterbuck']
+  ['Dennis and Linda', 'Clatterbuck'],
+  ['In Honor Of', 'Eugene Grant', 'Cheryl Grant'],
+  ['In Honor Of', 'Charles Gray', 'Marianne Gray']
 ];
 
 // Sample inscriptions that fill out the wall until enough real bricks are
