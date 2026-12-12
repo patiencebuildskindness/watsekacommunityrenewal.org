@@ -57,6 +57,7 @@ var PAVERS = [
   ['ST. Edmund\'s', 'Council of', 'Catholic Women 2026'],
   ['In Loving Memory of', 'Our Dad Cody Gregory', 'Rowan Parker Briggs'],
   ['Watseka FFA', '2027'],
+  ['Pastor Elaine & Bill', 'Daugherty', 'True Vine Ministry'],
   ['Jake Shawna', 'Aden Abby Quick'],
   ['C & C Tire and', 'Auto Service'],
   ['Dennis and Linda', 'Clatterbuck'],
