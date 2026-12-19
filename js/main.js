@@ -41,6 +41,7 @@ var PAVERS = [
   ['Walter&Elaine Romine', 'David Romine', 'Always in Our Hearts'],
   ['A FRIEND FOR LIFE', 'JEFF HARMS', 'Always in our Hearts'],
   ['Donald and Rosann', 'Miller'],
+  ['Rich and Bonnie', 'Slabik', 'And Cassie too!'],
   ['Iroquois Valley', 'Shrine Club'],
   ['JR and Carol', 'Kaufmann'],
   ['In Loving Memory of', 'Dominic "Ditty" and', 'Bonnie Lynch'],
@@ -62,7 +63,9 @@ var PAVERS = [
   ['C & C Tire and', 'Auto Service'],
   ['Dennis and Linda', 'Clatterbuck'],
   ['In Honor Of', 'Eugene Grant', 'Cheryl Grant'],
-  ['In Honor Of', 'Charles Gray', 'Marianne Gray']
+  ['In Honor Of', 'Charles Gray', 'Marianne Gray'],
+  ['Watseka', 'Family', 'Festival'],
+  ['In loving memory of', 'Benjamin M. Warren', '1995-2021']
 ];
 
 // Sample inscriptions that fill out the wall until enough real bricks are
