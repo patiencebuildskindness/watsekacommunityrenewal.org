@@ -65,7 +65,8 @@ var PAVERS = [
   ['In Honor Of', 'Eugene Grant', 'Cheryl Grant'],
   ['In Honor Of', 'Charles Gray', 'Marianne Gray'],
   ['Watseka', 'Family', 'Festival'],
-  ['In loving memory of', 'Benjamin M. Warren', '1995-2021']
+  ['In loving memory of', 'Benjamin M. Warren', '1995-2021'],
+  ['Watseka FFA Alumni', 'Association']
 ];
 
 // Sample inscriptions that fill out the wall until enough real bricks are
