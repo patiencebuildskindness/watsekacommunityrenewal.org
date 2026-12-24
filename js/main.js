@@ -67,6 +67,8 @@ var PAVERS = [
   ['Watseka', 'Family', 'Festival'],
   ['In loving memory of', 'Benjamin M. Warren', '1995-2021'],
   ['Watseka FFA Alumni', 'Association'],
+  ['In loving memory', 'Amanda Jo Harris', 'Always in our hearts'],
+  ['In loving memory of', 'Verna H. Townsend', 'Clarence Houtzel'],
   ['Barry & Marcia Craft']
 ];
 
