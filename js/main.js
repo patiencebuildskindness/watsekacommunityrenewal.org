@@ -74,7 +74,12 @@ var PAVERS = [
   ['Watseka FFA Alumni', 'Association'],
   ['In loving memory', 'Amanda Jo Harris', 'Always in our hearts'],
   ['In loving memory of', 'Verna H. Townsend', 'Clarence Houtzel'],
-  ['Barry & Marcia Craft']
+  ['Barry & Marcia Craft'],
+  ['Kevin and Pam', 'Verkler'],
+  ['In Memory of', 'Ralph and Bernadine', 'Buswell'],
+  ['In Memory of', 'Joyce and Marvin', 'Dillon'],
+  ['Rhonda Gagnon Harris', '05/31/76 - 08/26/24'],
+  ['Parker and Knox', 'August and Mallory']
 ];
 
 // Sample inscriptions that fill out the wall until enough real bricks are
